@@ -1,6 +1,6 @@
 ---
 id: B008
-status: Draft
+status: To do
 ---
 
 # Keep ongoing work understandable
@@ -22,11 +22,14 @@ Cover minimum useful work information, authoritative records, progress meanings,
 blockers, consequential decisions, and handoffs. Distinguish a record's content
 from its storage format and an optional board or index from a competing source
 of truth. Explain how exploratory progress differs from completed delivery.
+Standalone work retains the information established in B003 in its request or
+an existing work record, accessible to whoever performs or reviews it.
 
 Address timely requests for input and communication when commitments are at
-risk. Written updates should not duplicate clear records, and conversations
-need not all produce minutes. Leave priority choices to B007, acceptance to
-B009, and choosing optional communication cadences to B010. Exclude tracker
+risk. Own what needs communicating and when attention is required; B010 owns
+selection and adjustment of communication methods or cadences. Written updates
+should not duplicate clear records, and conversations need not all produce
+minutes. Leave priority choices to B007 and acceptance to B009. Exclude tracker
 configuration, automatic reporting, agent session formats, and activity logs.
 
 ## Acceptance criteria

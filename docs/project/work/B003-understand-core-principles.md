@@ -1,6 +1,6 @@
 ---
 id: B003
-status: Draft
+status: To do
 ---
 
 # Understand the core principles
@@ -23,10 +23,23 @@ small reviewable results, deliberate commitments, and evidence-led decisions.
 Explain the relationship between charters, briefs, slices, and task checklists.
 Keep tasks within slices and AI assistance optional.
 
+Preserve the full hierarchy for projects. Standalone requests and bounded
+investigations need no invented parent records, but must retain their purpose,
+intended result, scope, verification approach, and relevant decision or
+acceptance responsibility in the request or an existing work record. Uncertainty
+alone does not require a project. Reconsider framing when work reveals multiple
+related outcomes, consequential trade-offs, or a continuing effort needing
+shared purpose and coordination.
+
 Distinguish required information and responsibilities from optional formats,
 tools, and practices. Retain the Scrum motivation without requiring prior Scrum
 knowledge or claiming Scrum universally fails. Leave detailed activity guidance
 to the other briefs; do not prescribe organizational roles or agent policies.
+
+Use worked examples to check consistency, including trade-offs rather than only
+obvious good practice. Report what that evidence supports; examples alone do
+not establish unfamiliar-reader capability or improvements in real delivery.
+Reader trials are not a prerequisite for preparing the core principles.
 
 ## Acceptance criteria
 
@@ -40,8 +53,6 @@ to the other briefs; do not prescribe organizational roles or agent policies.
   coordinate, deliver, or assess work rather than merely maintain the process.
 - The principles apply to individuals and small teams without mandatory
   meetings, specific tools, or AI assistance.
-
-## Open questions
-
-- What is the smallest useful set of principles without repeating the whole
-  workflow or relying on unexplained methodology terms?
+- A reader can distinguish a project from standalone work, including bounded
+  investigation, without interpreting standalone as unrecorded or uncertainty
+  alone as a requirement to create a project.

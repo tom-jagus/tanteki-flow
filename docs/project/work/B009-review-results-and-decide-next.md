@@ -1,6 +1,6 @@
 ---
 id: B009
-status: Draft
+status: To do
 ---
 
 # Review results and decide what follows
@@ -21,18 +21,23 @@ Exploratory findings also need assessment without being mistaken for delivery.
 Cover evidence against acceptance criteria, missing evidence, appropriate review
 responsibilities, and feedback from people affected by the problem. Distinguish
 slice verification, brief outcome assessment, and reconsideration of project
-assumptions. AI may assist review but cannot establish user value by agreement.
+assumptions. Apply proportionate review to standalone work against its recorded
+purpose, intended result, scope, and verification approach without inventing a
+parent brief. AI may assist review but cannot establish user value by agreement.
 
 Clarify how implementation, integration, release, and availability affect agreed
 completion without prescribing a Git or release policy. Explain follow-up when
 findings challenge the solution or outcome. Leave shaping replacement work to
 B005 and B006, and evaluation of the workflow itself to B010. Do not prescribe
 review meetings or let reviewers silently change criteria to make results pass.
+Develop review examples alongside B005 and B006 so the evidence needed to assess
+their criteria is considered early, not only after the guidance is written.
 
 ## Acceptance criteria
 
 - A reader can assess satisfied, unmet, and unverified slice criteria using
-  evidence appropriate to exploratory or delivery work.
+  evidence appropriate to exploratory or delivery work. Standalone work is
+  assessed against its own recorded intent and checks, without parent documents.
 - An example shows a completed slice, or completed plan of slices, whose brief
   outcome remains unmet and requires a further decision.
 - Readers can identify who assesses and accepts a result, and what completion

@@ -1,6 +1,6 @@
 ---
 id: B007
-status: Draft
+status: To do
 ---
 
 # Choose and coordinate work deliberately
@@ -25,9 +25,11 @@ finish or unblock existing work before starting something else.
 
 Clarify decision responsibilities without prescribing job titles or requiring
 approval for every task. Explain how to defer, stop, or remove work deliberately
-and when a small standalone request does not need a brief. Leave record details
-to B008 and result acceptance to B009. Do not mandate scoring formulas, sprints,
-utilization targets, or fixed work-in-progress limits.
+and apply the standalone boundary from B003 and B004 when selecting requests
+without briefs. Standalone work remains recorded and subject to proportionate
+review; urgency is not permission to lose its purpose or verification approach.
+Leave record details to B008 and result acceptance to B009. Do not mandate
+scoring formulas, sprints, utilization targets, or fixed work-in-progress limits.
 
 ## Acceptance criteria
 

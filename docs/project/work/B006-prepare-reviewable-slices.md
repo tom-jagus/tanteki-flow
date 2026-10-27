@@ -1,14 +1,15 @@
 ---
 id: B006
-status: Draft
+status: To do
 ---
 
 # Prepare reviewable slices
 
 ## Outcome
 
-Readers can refine a brief into small exploratory or delivery slices and identify
-which slices are sufficiently defined to start.
+Readers can prepare small exploratory or delivery slices contributing to a
+brief, or proportionate standalone work, and identify what is sufficiently
+defined to start.
 
 ## Why
 
@@ -23,16 +24,22 @@ task checklists, dependencies, and constraints. Prefer end-to-end delivery where
 practical without excluding maintenance, technical improvements, or investigation.
 Exploration may produce negative or incomplete evidence rather than a conclusive
 answer. Delivery slices may describe selected solutions supporting the brief.
+Apply B003's minimum information to standalone work without inventing parent
+records. Bounded investigation can precede a delivery-ready brief; ordinary
+clarification need not become a slice.
 
 Explain how to recognize excessive scope and revisit a slice when discovery
 changes its assumptions. Leave priority and capacity decisions to B007 and
 assessment of delivered results to B009. Do not decompose the whole project in
-advance or turn task checklists into separately tracked work items.
+advance or turn task checklists into separately tracked work items. Test slice
+criteria against plausible evidence in the shared example developed with B005
+and B009 rather than postponing review considerations until after refinement.
 
 ## Acceptance criteria
 
 - A reader can produce slices whose contribution to the brief is clear and
-  whose results can be independently inspected or demonstrated.
+  whose results can be independently inspected or demonstrated. Standalone work
+  retains its own justification, scope, intended result, and verification approach.
 - Exploratory and delivery examples have acceptance criteria appropriate to
   their results without requiring each slice to achieve the brief's outcome.
 - A reader can distinguish acceptance criteria from implementation tasks and

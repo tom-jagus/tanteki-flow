@@ -1,6 +1,6 @@
 ---
 id: B004
-status: Draft
+status: To do
 ---
 
 # Establish a meaningful project
@@ -24,15 +24,25 @@ Distinguish known facts, assumptions, and unresolved questions. Explain when
 there is enough understanding to begin shaping briefs without demanding a
 complete specification or decomposition of the whole project.
 
-Address small standalone requests without forcing them into invented projects.
-Do not define projects by a minimum number of briefs. Leave detailed brief
-shaping to B005 and ongoing outcome review to B009. Exclude portfolio planning,
-business-case bureaucracy, and prescribed storage formats.
+Explain the initial choice between project framing and standalone work using
+the boundary established in B003. Standalone requests and bounded investigations
+retain the necessary work information without invented parent records.
+Uncertainty alone does not require a project. Reconsider framing for multiple
+related outcomes, consequential trade-offs, or a continuing effort needing
+shared purpose and coordination. Do not define projects by a minimum number of
+briefs. Leave detailed brief shaping to B005 and ongoing outcome review to B009.
+Exclude portfolio planning, business-case bureaucracy, and prescribed storage
+formats.
+
+Use a small worked example that can continue through brief shaping, slice
+preparation, interruption, and review. This checks consistency across the
+workflow without requiring all guidance to be completed in reading order.
 
 ## Acceptance criteria
 
-- A reader can distinguish a coherent project from an isolated request or an
-  unrelated collection of tasks, using understandable examples.
+- A reader can distinguish a coherent project from standalone work or an
+  unrelated collection of tasks. Examples include a bounded investigation that
+  remains standalone and work whose consequences warrant reconsidering framing.
 - A reader can describe a problem and who experiences it without substituting
   a requested solution for the problem statement.
 - A reader can write a charter that separates the problem, intended value,
@@ -46,5 +56,3 @@ business-case bureaucracy, and prescribed storage formats.
 
 - What evidence is sufficient to establish a useful initial charter while
   keeping uncertainty visible?
-- How should the guidance distinguish a small standalone request from work
-  whose uncertainty or consequences warrant explicit project framing?
